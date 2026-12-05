@@ -12,7 +12,8 @@ I'm a mobile app design & programming student at **UCAS – Gaza**, building And
   - Email: [Saleh.yosef04@gmail.com](mailto:Saleh.yosef04@gmail.com)
   - [LinkedIn](https://www.linkedin.com/in/yosef-saleh-390438280)
   - [YouTube](https://www.youtube.com/@YosefKhSaleh)
-
+  - [WhatsApp](https://wa.me/970598352820)
+  
 ## 🧊 My Contributions in 3D
 
 <p align="center">
