@@ -11,6 +11,7 @@ I'm a mobile app design & programming student at **UCAS – Gaza**, building And
 - 📫 How to reach me:
   - Email: [Saleh.yosef04@gmail.com](mailto:Saleh.yosef04@gmail.com)
   - [LinkedIn](https://www.linkedin.com/in/yosef-saleh-390438280)
+  - [YouTube](https://www.youtube.com/@YosefKhSaleh)
 
 ## 🧊 My Contributions in 3D
 
@@ -34,6 +35,11 @@ I'm a mobile app design & programming student at **UCAS – Gaza**, building And
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
 
 ## 👻 Pac-Man is eating my commits
 
