@@ -12,10 +12,13 @@ I'm a mobile app design & programming student at **UCAS – Gaza**, building And
   - Email: [Saleh.yosef04@gmail.com](mailto:Saleh.yosef04@gmail.com)
   - [LinkedIn](https://www.linkedin.com/in/yosef-saleh-390438280)
 
-## 📈 GitHub Stats
+## 🧊 My Contributions in 3D
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yosef-khaled04&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contributions" />
+  </picture>
 </p>
 
 ## ⚡ Technologies
@@ -32,11 +35,11 @@ I'm a mobile app design & programming student at **UCAS – Gaza**, building And
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-## 🐍 Contributions
+## 👻 Pac-Man is eating my commits
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/output/github-snake.svg" alt="Snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/output/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/yosef-khaled04/yosef-khaled04/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" />
   </picture>
 </p>
